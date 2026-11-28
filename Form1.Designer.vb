@@ -28,9 +28,12 @@ Partial Class Form1
         ' 
         AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(1376, 742)
+        ClientSize = New Size(482, 703)
+        FormBorderStyle = FormBorderStyle.FixedSingle
+        MaximizeBox = False
         Name = "Form1"
-        Text = "Form1"
+        StartPosition = FormStartPosition.CenterScreen
+        Text = "faruk kartal - 1311250095 - wordle"
         ResumeLayout(False)
     End Sub
 
