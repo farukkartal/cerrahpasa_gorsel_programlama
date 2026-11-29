@@ -2,6 +2,7 @@
     Private gizli_kelime As String
     Private deneme_sayisi As Integer
     Private oyun_bitti As Boolean
+    Private rastgele As New Random
     Private kelimeler1(), kelimeler2(), kelimeler3() As String
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
@@ -21,6 +22,15 @@
         yeni_oyun()
     End Sub
     Private Sub yeni_oyun()
+        Select Case cmb_zorluk.SelectedIndex
+            Case 0
+                gizli_kelime = kelimeler1(rastgele.Next(kelimeler1.Length))
+            Case 1
+                gizli_kelime = kelimeler2(rastgele.Next(kelimeler2.Length))
+            Case 2
+                gizli_kelime = kelimeler3(rastgele.Next(kelimeler3.Length))
 
+        End Select
+        lbl_durum.Text = gizli_kelime
     End Sub
 End Class
