@@ -58,7 +58,7 @@
         If oyun_bitti = True Then
             Exit Sub
         End If
-        tahmin = txt_tahmin.Text
+        tahmin = txt_tahmin.Text.ToUpper(New Globalization.CultureInfo("tr-TR"))
         If tahmin.Length < 5 Or tahmin.Length > 5 Then
             lbl_durum.Text = "kelime 5 harf olmalı"
             Exit Sub

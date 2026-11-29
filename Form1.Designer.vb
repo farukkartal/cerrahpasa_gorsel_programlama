@@ -543,7 +543,6 @@ Partial Class Form1
         ' 
         ' txt_tahmin
         ' 
-        txt_tahmin.CharacterCasing = CharacterCasing.Upper
         txt_tahmin.Font = New Font("Segoe UI", 16.2F, FontStyle.Regular, GraphicsUnit.Point, CByte(162))
         txt_tahmin.Location = New Point(112, 434)
         txt_tahmin.MaxLength = 30
