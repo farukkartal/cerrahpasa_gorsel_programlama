@@ -52,6 +52,8 @@
         Dim kare As Control
         Dim harf As String
         Dim i As Integer
+        Dim k As Integer
+        Dim eslesti(4) As Boolean
 
         If oyun_bitti = True Then
             Exit Sub
@@ -67,6 +69,19 @@
             kare = tlp_izgara.GetControlFromPosition(sutun, satir)
             harf = tahmin(i)
             kare.Text = harf
+        Next
+        For i = 0 To 4
+            eslesti(i) = False
+        Next
+
+        For k = 0 To 4
+            satir = deneme_sayisi
+            sutun = k
+            kare = tlp_izgara.GetControlFromPosition(sutun, satir)
+            If tahmin(k) = gizli_kelime(k) Then
+                kare.BackColor = Color.LimeGreen
+                eslesti(k) = True
+            End If
         Next
     End Sub
 End Class
