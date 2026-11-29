@@ -53,6 +53,8 @@
         Dim harf As String
         Dim i As Integer
         Dim k As Integer
+        Dim j As Integer
+        Dim bulundu As Boolean
         Dim eslesti(4) As Boolean
 
         If oyun_bitti = True Then
@@ -81,6 +83,30 @@
             If tahmin(k) = gizli_kelime(k) Then
                 kare.BackColor = Color.LimeGreen
                 eslesti(k) = True
+            End If
+        Next
+        For k = 0 To 4
+            sutun = k
+            satir = deneme_sayisi
+            kare = tlp_izgara.GetControlFromPosition(sutun, satir)
+
+
+            If tahmin(k) <> gizli_kelime(k) Then
+                bulundu = False
+
+                For j = 0 To 4
+                    If eslesti(j) = False AndAlso tahmin(k) = gizli_kelime(j) Then
+                        kare.BackColor = Color.Gold
+                        eslesti(j) = True
+                        bulundu = True
+                        Exit For
+                    End If
+                Next
+
+
+                If bulundu = False Then
+                    kare.BackColor = Color.DarkGray
+                End If
             End If
         Next
     End Sub
