@@ -574,6 +574,7 @@ Partial Class Form1
         ' 
         ' flp_satir1
         ' 
+        flp_satir1.AutoSize = True
         flp_satir1.Controls.Add(Button1)
         flp_satir1.Controls.Add(Button2)
         flp_satir1.Controls.Add(Button3)
@@ -701,6 +702,7 @@ Partial Class Form1
         ' 
         ' flp_satir2
         ' 
+        flp_satir2.AutoSize = True
         flp_satir2.Controls.Add(Button11)
         flp_satir2.Controls.Add(Button12)
         flp_satir2.Controls.Add(Button13)
@@ -840,6 +842,7 @@ Partial Class Form1
         ' 
         ' flp_satir3
         ' 
+        flp_satir3.AutoSize = True
         flp_satir3.Controls.Add(btn_gir)
         flp_satir3.Controls.Add(Button23)
         flp_satir3.Controls.Add(Button24)
