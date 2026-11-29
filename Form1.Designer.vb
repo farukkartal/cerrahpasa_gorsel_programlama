@@ -53,6 +53,8 @@ Partial Class Form1
         Label28 = New Label()
         Label29 = New Label()
         Label30 = New Label()
+        txt_tahmin = New TextBox()
+        btn_tahmin = New Button()
         tlp_izgara.SuspendLayout()
         SuspendLayout()
         ' 
@@ -94,7 +96,7 @@ Partial Class Form1
         tlp_izgara.Controls.Add(Label3, 2, 0)
         tlp_izgara.Controls.Add(Label2, 1, 0)
         tlp_izgara.Controls.Add(Label1, 0, 0)
-        tlp_izgara.Location = New Point(82, 20)
+        tlp_izgara.Location = New Point(112, 30)
         tlp_izgara.Name = "tlp_izgara"
         tlp_izgara.RowCount = 6
         tlp_izgara.RowStyles.Add(New RowStyle(SizeType.Absolute, 64F))
@@ -496,11 +498,35 @@ Partial Class Form1
         Label30.Text = "A" & vbCrLf
         Label30.TextAlign = ContentAlignment.MiddleCenter
         ' 
+        ' txt_tahmin
+        ' 
+        txt_tahmin.CharacterCasing = CharacterCasing.Upper
+        txt_tahmin.Font = New Font("Segoe UI", 16.2F, FontStyle.Regular, GraphicsUnit.Point, CByte(162))
+        txt_tahmin.Location = New Point(112, 434)
+        txt_tahmin.MaxLength = 5
+        txt_tahmin.Name = "txt_tahmin"
+        txt_tahmin.PlaceholderText = "kelime yaz"
+        txt_tahmin.Size = New Size(190, 43)
+        txt_tahmin.TabIndex = 1
+        txt_tahmin.TextAlign = HorizontalAlignment.Center
+        ' 
+        ' btn_tahmin
+        ' 
+        btn_tahmin.Font = New Font("Segoe UI", 10.8F, FontStyle.Bold, GraphicsUnit.Point, CByte(162))
+        btn_tahmin.Location = New Point(312, 434)
+        btn_tahmin.Name = "btn_tahmin"
+        btn_tahmin.Size = New Size(120, 43)
+        btn_tahmin.TabIndex = 2
+        btn_tahmin.Text = "tahmin et"
+        btn_tahmin.UseVisualStyleBackColor = True
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(482, 703)
+        ClientSize = New Size(542, 773)
+        Controls.Add(btn_tahmin)
+        Controls.Add(txt_tahmin)
         Controls.Add(tlp_izgara)
         FormBorderStyle = FormBorderStyle.FixedSingle
         MaximizeBox = False
@@ -509,6 +535,7 @@ Partial Class Form1
         Text = "faruk kartal - 1311250095 - wordle"
         tlp_izgara.ResumeLayout(False)
         ResumeLayout(False)
+        PerformLayout()
     End Sub
 
     Friend WithEvents tlp_izgara As TableLayoutPanel
@@ -542,5 +569,7 @@ Partial Class Form1
     Friend WithEvents Label4 As Label
     Friend WithEvents Label3 As Label
     Friend WithEvents Label2 As Label
+    Friend WithEvents txt_tahmin As TextBox
+    Friend WithEvents btn_tahmin As Button
 
 End Class
