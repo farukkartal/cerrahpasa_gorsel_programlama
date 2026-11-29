@@ -46,14 +46,27 @@
     End Sub
 
     Private Sub btn_tahmin_Click(sender As Object, e As EventArgs) Handles btn_tahmin.Click
+        Dim tahmin As String
+        Dim sutun As Integer
+        Dim satir As Integer
+        Dim kare As Control
+        Dim harf As String
+        Dim i As Integer
+
         If oyun_bitti = True Then
             Exit Sub
         End If
-        Dim tahmin As String = txt_tahmin.Text
+        tahmin = txt_tahmin.Text
         If tahmin.Length < 5 Or tahmin.Length > 5 Then
             lbl_durum.Text = "kelime 5 harf olmalı"
             Exit Sub
         End If
-
+        For i = 0 To 4
+            sutun = i
+            satir = deneme_sayisi
+            kare = tlp_izgara.GetControlFromPosition(sutun, satir)
+            harf = tahmin(i)
+            kare.Text = harf
+        Next
     End Sub
 End Class
