@@ -1,5 +1,26 @@
 ﻿Public Class Form1
+    Private gizli_kelime As String
+    Private deneme_sayisi As Integer
+    Private oyun_bitti As Boolean
+    Private kelimeler1(), kelimeler2(), kelimeler3() As String
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
+        kelimeler1 = {"KALEM", "KİTAP", "ARABA", "ELMAS", "DENİZ", "BULUT", "KAPAK", "KÖPEK", "ASLAN",
+                     "BALIK", "ŞEKER", "LİMON", "ÇORBA", "ORMAN", "SINIF", "ÇANTA", "KULAK", "BURUN",
+                     "METAL", "DEMİR", "ALTIN", "SOKAK", "MUTLU", "TATLI", "HAMUR"}
+
+        kelimeler2 = {"BAHÇE", "ÇİÇEK", "GÜNEŞ", "KARGA", "NEHİR", "KUZEY", "GÜNEY", "KAĞIT", "SİLGİ",
+                     "KAZAK", "ÇORAP", "DUDAK", "BAKIR", "ÇELİK", "GÜMÜŞ", "KÖPRÜ", "ŞEHİR", "HIZLI",
+                     "YAVAŞ", "TÜNEL", "PERDE", "ÇAKIL", "KUMAŞ", "ÇEKİÇ", "HAVUZ"}
+
+        kelimeler3 = {"ÖĞLEN", "DÜĞÜM", "YOĞUN", "SAĞIR", "BOĞAZ", "KÖFTE", "JETON", "ZEBRA", "PÜRÜZ",
+                     "LEVHA", "ÇÜRÜK", "BÜYÜK", "TÜTÜN", "FIRÇA", "VAPUR", "ÇEYİZ", "MAZOT", "YÜZÜK",
+                     "ÇAMUR", "ZEHİR", "ŞAHİN", "KÜREK", "DÖVİZ", "VEZİR", "FİDAN"}
+
         cmb_zorluk.SelectedIndex = 1
+        yeni_oyun()
+    End Sub
+    Private Sub yeni_oyun()
+
     End Sub
 End Class
