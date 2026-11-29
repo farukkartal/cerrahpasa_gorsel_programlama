@@ -31,6 +31,17 @@
                 gizli_kelime = kelimeler3(rastgele.Next(kelimeler3.Length))
 
         End Select
+        deneme_sayisi = 0
+        oyun_bitti = False
+        txt_tahmin.Text = ""
+        For Each kare As Control In tlp_izgara.Controls
+            kare.Text = ""
+            kare.BackColor = Color.White
+        Next
         lbl_durum.Text = gizli_kelime
+    End Sub
+
+    Private Sub btn_yeni_oyun_Click(sender As Object, e As EventArgs) Handles btn_yeni_oyun.Click
+        yeni_oyun()
     End Sub
 End Class
