@@ -55,6 +55,7 @@ Partial Class Form1
         Label30 = New Label()
         txt_tahmin = New TextBox()
         btn_tahmin = New Button()
+        lbl_durum = New Label()
         tlp_izgara.SuspendLayout()
         SuspendLayout()
         ' 
@@ -520,11 +521,22 @@ Partial Class Form1
         btn_tahmin.Text = "tahmin et"
         btn_tahmin.UseVisualStyleBackColor = True
         ' 
+        ' lbl_durum
+        ' 
+        lbl_durum.Font = New Font("Segoe UI", 10.8F, FontStyle.Regular, GraphicsUnit.Point, CByte(162))
+        lbl_durum.Location = New Point(112, 487)
+        lbl_durum.Name = "lbl_durum"
+        lbl_durum.Size = New Size(320, 30)
+        lbl_durum.TabIndex = 3
+        lbl_durum.Text = "durum mesajı"
+        lbl_durum.TextAlign = ContentAlignment.MiddleCenter
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(542, 773)
+        Controls.Add(lbl_durum)
         Controls.Add(btn_tahmin)
         Controls.Add(txt_tahmin)
         Controls.Add(tlp_izgara)
@@ -571,5 +583,6 @@ Partial Class Form1
     Friend WithEvents Label2 As Label
     Friend WithEvents txt_tahmin As TextBox
     Friend WithEvents btn_tahmin As Button
+    Friend WithEvents lbl_durum As Label
 
 End Class
