@@ -22,6 +22,7 @@ Partial Class Form1
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
+        components = New ComponentModel.Container()
         tlp_izgara = New TableLayoutPanel()
         Label30 = New Label()
         Label29 = New Label()
@@ -90,6 +91,10 @@ Partial Class Form1
         Button29 = New Button()
         Button30 = New Button()
         btn_sil = New Button()
+        cmb_zorluk = New ComboBox()
+        lbl_sure = New Label()
+        btn_yeni_oyun = New Button()
+        tmr_sure = New Timer(components)
         tlp_izgara.SuspendLayout()
         flp_satir1.SuspendLayout()
         flp_satir2.SuspendLayout()
@@ -961,11 +966,46 @@ Partial Class Form1
         btn_sil.Text = "SİL"
         btn_sil.UseVisualStyleBackColor = True
         ' 
+        ' cmb_zorluk
+        ' 
+        cmb_zorluk.DropDownStyle = ComboBoxStyle.DropDownList
+        cmb_zorluk.FormattingEnabled = True
+        cmb_zorluk.Items.AddRange(New Object() {"kolay", "normal", "zor"})
+        cmb_zorluk.Location = New Point(29, 720)
+        cmb_zorluk.Name = "cmb_zorluk"
+        cmb_zorluk.Size = New Size(130, 28)
+        cmb_zorluk.TabIndex = 7
+        ' 
+        ' lbl_sure
+        ' 
+        lbl_sure.Location = New Point(169, 718)
+        lbl_sure.Name = "lbl_sure"
+        lbl_sure.Size = New Size(204, 32)
+        lbl_sure.TabIndex = 8
+        lbl_sure.Text = "süre: --"
+        lbl_sure.TextAlign = ContentAlignment.MiddleCenter
+        ' 
+        ' btn_yeni_oyun
+        ' 
+        btn_yeni_oyun.Location = New Point(383, 716)
+        btn_yeni_oyun.Name = "btn_yeni_oyun"
+        btn_yeni_oyun.Size = New Size(130, 36)
+        btn_yeni_oyun.TabIndex = 9
+        btn_yeni_oyun.Text = "yeni oyun"
+        btn_yeni_oyun.UseVisualStyleBackColor = True
+        ' 
+        ' tmr_sure
+        ' 
+        tmr_sure.Interval = 1000
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(542, 773)
+        ClientSize = New Size(542, 813)
+        Controls.Add(btn_yeni_oyun)
+        Controls.Add(lbl_sure)
+        Controls.Add(cmb_zorluk)
         Controls.Add(flp_satir3)
         Controls.Add(flp_satir2)
         Controls.Add(flp_satir1)
@@ -1054,5 +1094,9 @@ Partial Class Form1
     Friend WithEvents Button29 As Button
     Friend WithEvents Button30 As Button
     Friend WithEvents btn_sil As Button
+    Friend WithEvents cmb_zorluk As ComboBox
+    Friend WithEvents lbl_sure As Label
+    Friend WithEvents btn_yeni_oyun As Button
+    Friend WithEvents tmr_sure As Timer
 
 End Class
