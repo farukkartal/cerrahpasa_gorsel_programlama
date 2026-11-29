@@ -44,4 +44,16 @@
     Private Sub btn_yeni_oyun_Click(sender As Object, e As EventArgs) Handles btn_yeni_oyun.Click
         yeni_oyun()
     End Sub
+
+    Private Sub btn_tahmin_Click(sender As Object, e As EventArgs) Handles btn_tahmin.Click
+        If oyun_bitti = True Then
+            Exit Sub
+        End If
+        Dim tahmin As String = txt_tahmin.Text
+        If tahmin.Length < 5 Or tahmin.Length > 5 Then
+            lbl_durum.Text = "kelime 5 harf olmalı"
+            Exit Sub
+        End If
+
+    End Sub
 End Class
