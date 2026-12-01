@@ -114,5 +114,7 @@
             oyun_bitti = True
             Exit Sub
         End If
+        deneme_sayisi = deneme_sayisi + 1
+        txt_tahmin.Text = ""
     End Sub
 End Class
