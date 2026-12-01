@@ -116,5 +116,8 @@
         End If
         deneme_sayisi = deneme_sayisi + 1
         txt_tahmin.Text = ""
+        If deneme_sayisi = 6 Then
+            lbl_durum.Text = "kaybettin, kelime: " & gizli_kelime
+        End If
     End Sub
 End Class
