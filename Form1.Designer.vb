@@ -1002,6 +1002,7 @@ Partial Class Form1
         ' 
         ' Form1
         ' 
+        AcceptButton = btn_tahmin
         AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(542, 813)
