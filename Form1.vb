@@ -109,5 +109,10 @@
                 End If
             End If
         Next
+        If tahmin = gizli_kelime Then
+            lbl_durum.Text = "tebrikler " & (deneme_sayisi + 1) & " denemede buldun"
+            oyun_bitti = True
+            Exit Sub
+        End If
     End Sub
 End Class
