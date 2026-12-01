@@ -3,6 +3,7 @@
     Private deneme_sayisi As Integer
     Private oyun_bitti As Boolean
     Private rastgele As New Random
+    Private kalan_sure As Integer
     Private kelimeler1(), kelimeler2(), kelimeler3() As String
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
@@ -39,6 +40,7 @@
             kare.BackColor = Color.White
         Next
         lbl_durum.Text = gizli_kelime
+        sure_baslat()
     End Sub
 
     Private Sub btn_yeni_oyun_Click(sender As Object, e As EventArgs) Handles btn_yeni_oyun.Click
@@ -120,4 +122,21 @@
             lbl_durum.Text = "kaybettin, kelime: " & gizli_kelime
         End If
     End Sub
+    Private Sub sure_baslat()
+        tmr_sure.Stop()
+        Select Case cmb_zorluk.SelectedIndex
+            Case 0
+                lbl_sure.Text = "süresiz"
+                Exit Sub
+
+            Case 1
+                kalan_sure = 180
+
+            Case 2
+                kalan_sure = 90
+        End Select
+        lbl_sure.Text = "süre: " & kalan_sure
+        tmr_sure.Start()
+    End Sub
+
 End Class
