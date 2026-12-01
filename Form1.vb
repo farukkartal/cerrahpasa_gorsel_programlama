@@ -139,4 +139,14 @@
         tmr_sure.Start()
     End Sub
 
+    Private Sub tmr_sure_Tick(sender As Object, e As EventArgs) Handles tmr_sure.Tick
+        kalan_sure = kalan_sure - 1
+        lbl_sure.Text = "süre: " & kalan_sure
+
+        If kalan_sure = 0 Then
+            tmr_sure.Stop()
+            lbl_durum.Text = "süre doldu, kelime: " & gizli_kelime
+            oyun_bitti = True
+        End If
+    End Sub
 End Class
