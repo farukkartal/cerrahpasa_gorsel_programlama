@@ -114,12 +114,15 @@
         If tahmin = gizli_kelime Then
             lbl_durum.Text = "tebrikler " & (deneme_sayisi + 1) & " denemede buldun"
             oyun_bitti = True
+            tmr_sure.Stop()
             Exit Sub
         End If
         deneme_sayisi = deneme_sayisi + 1
         txt_tahmin.Text = ""
         If deneme_sayisi = 6 Then
             lbl_durum.Text = "kaybettin, kelime: " & gizli_kelime
+            oyun_bitti = True
+            tmr_sure.Stop()
         End If
     End Sub
     Private Sub sure_baslat()
