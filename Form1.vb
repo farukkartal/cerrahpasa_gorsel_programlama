@@ -152,4 +152,17 @@
             oyun_bitti = True
         End If
     End Sub
+
+    Private Sub harf_tusu_Click(sender As Object, e As EventArgs) Handles Button1.Click, Button2.Click, Button3.Click, Button4.Click, Button5.Click, Button6.Click, Button7.Click, Button8.Click, Button9.Click, Button10.Click, Button11.Click, Button12.Click, Button13.Click, Button14.Click, Button15.Click, Button16.Click, Button17.Click, Button18.Click, Button19.Click, Button20.Click, Button21.Click, Button23.Click, Button24.Click, Button25.Click, Button26.Click, Button27.Click, Button28.Click, Button29.Click, Button30.Click
+        Dim tus As Button
+        Dim kelime_uzunluk As Integer
+        If oyun_bitti = True Then
+            Exit Sub
+        End If
+        tus = CType(sender, Button)
+        kelime_uzunluk = txt_tahmin.Text.Length
+        If kelime_uzunluk < 5 Then
+            txt_tahmin.Text = txt_tahmin.Text & tus.Text
+        End If
+    End Sub
 End Class
