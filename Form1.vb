@@ -165,4 +165,8 @@
             txt_tahmin.Text = txt_tahmin.Text & tus.Text
         End If
     End Sub
+
+    Private Sub btn_gir_Click(sender As Object, e As EventArgs) Handles btn_gir.Click
+        btn_tahmin.PerformClick()
+    End Sub
 End Class
