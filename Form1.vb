@@ -169,4 +169,15 @@
     Private Sub btn_gir_Click(sender As Object, e As EventArgs) Handles btn_gir.Click
         btn_tahmin.PerformClick()
     End Sub
+
+    Private Sub btn_sil_Click(sender As Object, e As EventArgs) Handles btn_sil.Click
+        Dim yazi As String
+        If oyun_bitti = True Then
+            Exit Sub
+        End If
+        yazi = txt_tahmin.Text
+        If yazi.Length > 0 Then
+            txt_tahmin.Text = yazi.Substring(0, yazi.Length - 1)
+        End If
+    End Sub
 End Class
