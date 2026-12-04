@@ -39,6 +39,11 @@
             kare.Text = ""
             kare.BackColor = Color.White
         Next
+        For Each panel As Control In {flp_satir1, flp_satir2, flp_satir3}
+            For Each tus As Control In panel.Controls
+                tus.BackColor = SystemColors.Control
+            Next
+        Next
         lbl_durum.Text = gizli_kelime
         sure_baslat()
     End Sub
@@ -111,6 +116,12 @@
                 End If
             End If
         Next
+        For k = 0 To 4
+            harf = tahmin(k)
+            If gizli_kelime.Contains(harf) = False Then
+                tusu_griye_boya(harf)
+            End If
+        Next
         If tahmin = gizli_kelime Then
             lbl_durum.Text = "tebrikler " & (deneme_sayisi + 1) & " denemede buldun"
             oyun_bitti = True
@@ -180,17 +191,11 @@
             txt_tahmin.Text = yazi.Substring(0, yazi.Length - 1)
         End If
     End Sub
-    Private Sub tusu_boya(harf As String, renk As Color)
+    Private Sub tusu_griye_boya(harf As String)
         For Each panel As Control In {flp_satir1, flp_satir2, flp_satir3}
             For Each tus As Control In panel.Controls
                 If tus.Text = harf Then
-                    If renk = Color.LimeGreen Then
-                        tus.BackColor = renk
-                    ElseIf renk = Color.Gold AndAlso tus.BackColor <> Color.LimeGreen Then
-                        tus.BackColor = renk
-                    ElseIf renk = Color.DarkGray AndAlso tus.BackColor <> Color.LimeGreen AndAlso tus.BackColor <> Color.Gold Then
-                        tus.BackColor = renk
-                    End If
+                    tus.BackColor = Color.DarkGray
                 End If
             Next
         Next
