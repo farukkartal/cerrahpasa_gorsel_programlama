@@ -200,4 +200,8 @@
             Next
         Next
     End Sub
+
+    Private Sub cmb_zorluk_SelectedIndexChanged(sender As Object, e As EventArgs) Handles cmb_zorluk.SelectedIndexChanged
+        yeni_oyun()
+    End Sub
 End Class
