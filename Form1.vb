@@ -44,7 +44,7 @@
                 tus.BackColor = SystemColors.Control
             Next
         Next
-        lbl_durum.Text = gizli_kelime
+        lbl_durum.Text = ""
         sure_baslat()
     End Sub
 
