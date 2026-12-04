@@ -180,4 +180,19 @@
             txt_tahmin.Text = yazi.Substring(0, yazi.Length - 1)
         End If
     End Sub
+    Private Sub tusu_boya(harf As String, renk As Color)
+        For Each panel As Control In {flp_satir1, flp_satir2, flp_satir3}
+            For Each tus As Control In panel.Controls
+                If tus.Text = harf Then
+                    If renk = Color.LimeGreen Then
+                        tus.BackColor = renk
+                    ElseIf renk = Color.Gold AndAlso tus.BackColor <> Color.LimeGreen Then
+                        tus.BackColor = renk
+                    ElseIf renk = Color.DarkGray AndAlso tus.BackColor <> Color.LimeGreen AndAlso tus.BackColor <> Color.Gold Then
+                        tus.BackColor = renk
+                    End If
+                End If
+            Next
+        Next
+    End Sub
 End Class
